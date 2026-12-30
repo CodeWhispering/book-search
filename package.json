@@ -4,7 +4,7 @@
   "description": "Buscador de livros em Vue 3 com a API aberta do Open Library: busca por título, autor ou assunto, filtros, paginação, detalhes da obra com edições e capas, e uma estante pessoal (quero ler, lendo, lido).",
   "type": "module",
   "private": true,
-  "author": "NullVulp",
+  "author": "CodeWhispering",
   "license": "MIT",
   "scripts": {
     "dev": "vite",

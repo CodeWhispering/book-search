@@ -75,7 +75,7 @@ const showForm = computed(() => ['home', 'search'].includes(route.value.name));
         Dados e capas: <a href="https://openlibrary.org" target="_blank" rel="noopener noreferrer">Open Library</a>, um projeto do Internet Archive.
         Os dados bibliográficos são de domínio público (CC0).
       </p>
-      <p>Projeto de portfólio · <a href="https://github.com/NullVulp/book-search" target="_blank" rel="noopener noreferrer">código-fonte</a></p>
+      <p>Projeto de portfólio · <a href="https://github.com/CodeWhispering/book-search" target="_blank" rel="noopener noreferrer">código-fonte</a></p>
     </footer>
   </div>
 </template>

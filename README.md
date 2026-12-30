@@ -2,7 +2,7 @@
 
 # Estante — Buscador de Livros
 
-[![Testes](https://github.com/NullVulp/book-search/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/book-search/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/book-search/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/book-search/actions/workflows/testes.yml)
 
 Buscador de livros em **Vue 3** com a API aberta do **Open Library**: busca por título, autor ou assunto, filtros de idioma e ordenação, paginação, **detalhes da obra com descrição, assuntos e edições**, capas, e uma **estante pessoal** (quero ler, lendo, lido) com nota e backup. Sem chave de API e sem backend.
 
@@ -35,7 +35,7 @@ O Open Library é mantido pelo Internet Archive, sem fins lucrativos, e pede uso
 - **guarda em cache** as respostas por 1 hora, sem repetir buscas e obras já abertas;
 - não busca a cada tecla: a busca roda ao enviar o formulário ou mudar um filtro.
 
-O Open Library também recomenda identificar a aplicação pelo cabeçalho `User-Agent`, mas os navegadores **não permitem** definir esse cabeçalho via `fetch`. Para uso intenso, o caminho é colocar um pequeno proxy no servidor que envie o `User-Agent` com um contato (como no projeto [movie-search](https://github.com/NullVulp/movie-search)).
+O Open Library também recomenda identificar a aplicação pelo cabeçalho `User-Agent`, mas os navegadores **não permitem** definir esse cabeçalho via `fetch`. Para uso intenso, o caminho é colocar um pequeno proxy no servidor que envie o `User-Agent` com um contato (como no projeto [movie-search](https://github.com/CodeWhispering/movie-search)).
 
 ## Tecnologias
 
@@ -78,7 +78,7 @@ book-search/
 Requisitos: **Node.js 20+** e npm. Não há variáveis de ambiente.
 
 ```bash
-git clone https://github.com/NullVulp/book-search.git
+git clone https://github.com/CodeWhispering/book-search.git
 cd book-search
 npm install
 npm run dev       # http://localhost:5173
