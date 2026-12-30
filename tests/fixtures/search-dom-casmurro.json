@@ -1,0 +1,107 @@
+{
+ "numFound": 4,
+ "start": 0,
+ "numFoundExact": true,
+ "num_found": 4,
+ "q": "dom casmurro",
+ "offset": null,
+ "docs": [
+  {
+   "key": "/works/OL1001W",
+   "title": "Dom Casmurro",
+   "author_name": [
+    "Machado de Assis"
+   ],
+   "author_key": [
+    "OL501A"
+   ],
+   "first_publish_year": 1899,
+   "edition_count": 87,
+   "language": [
+    "por",
+    "eng",
+    "spa",
+    "fre",
+    "ger"
+   ],
+   "subject": [
+    "Brazilian fiction",
+    "Jealousy",
+    "Rio de Janeiro (Brazil)",
+    "Fiction"
+   ],
+   "ebook_access": "public",
+   "cover_i": 9001,
+   "number_of_pages_median": 256
+  },
+  {
+   "key": "/works/OL1002W",
+   "title": "Memórias póstumas de Brás Cubas",
+   "author_name": [
+    "Machado de Assis"
+   ],
+   "author_key": [
+    "OL501A"
+   ],
+   "first_publish_year": 1881,
+   "edition_count": 64,
+   "language": [
+    "por",
+    "eng",
+    "spa"
+   ],
+   "subject": [
+    "Brazilian fiction",
+    "Satire"
+   ],
+   "ebook_access": "public",
+   "cover_i": 9002,
+   "number_of_pages_median": 208
+  },
+  {
+   "key": "/works/OL1003W",
+   "title": "Quincas Borba",
+   "author_name": [
+    "Machado de Assis"
+   ],
+   "author_key": [
+    "OL501A"
+   ],
+   "first_publish_year": 1891,
+   "edition_count": 31,
+   "language": [
+    "por",
+    "eng"
+   ],
+   "subject": [
+    "Brazilian fiction"
+   ],
+   "ebook_access": "borrowable",
+   "cover_i": 9003,
+   "number_of_pages_median": 280
+  },
+  {
+   "key": "/works/OL1004W",
+   "title": "Dom Casmurro: edição comentada",
+   "author_name": [
+    "Machado de Assis",
+    "Organizador Exemplo"
+   ],
+   "author_key": [
+    "OL501A",
+    "OL777A"
+   ],
+   "first_publish_year": 2016,
+   "edition_count": 1,
+   "language": [
+    "por"
+   ],
+   "subject": [
+    "Literary criticism"
+   ],
+   "ebook_access": "no_ebook",
+   "number_of_pages_median": 320,
+   "subtitle": "Com notas e ensaios"
+  }
+ ]
+}

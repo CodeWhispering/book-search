@@ -1,0 +1,59 @@
+{
+ "size": 87,
+ "entries": [
+  {
+   "key": "/books/OL11M",
+   "title": "Dom Casmurro",
+   "publishers": [
+    "Editora Exemplo"
+   ],
+   "publish_date": "2019",
+   "number_of_pages": 256,
+   "isbn_13": [
+    "9780000000001"
+   ],
+   "languages": [
+    {
+     "key": "/languages/por"
+    }
+   ],
+   "covers": [
+    9001
+   ]
+  },
+  {
+   "key": "/books/OL12M",
+   "title": "Dom Casmurro",
+   "publishers": [
+    "Oxford University Press"
+   ],
+   "publish_date": "March 1997",
+   "number_of_pages": 244,
+   "isbn_10": [
+    "0000000002"
+   ],
+   "languages": [
+    {
+     "key": "/languages/eng"
+    }
+   ]
+  },
+  {
+   "key": "/books/OL13M",
+   "title": "Dom Casmurro",
+   "publishers": [
+    "H. Garnier"
+   ],
+   "publish_date": "1899",
+   "languages": [
+    {
+     "key": "/languages/por"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "inválida"
+  }
+ ]
+}

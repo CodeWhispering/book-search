@@ -1,0 +1,52 @@
+{
+ "key": "/works/OL1001W",
+ "title": "Dom Casmurro",
+ "type": {
+  "key": "/type/work"
+ },
+ "authors": [
+  {
+   "author": {
+    "key": "/authors/OL501A"
+   },
+   "type": {
+    "key": "/type/author_role"
+   }
+  }
+ ],
+ "description": {
+  "type": "/type/text",
+  "value": "Bento Santiago, o Bentinho, já velho, decide contar a própria história: a infância em Matacavalos, o amor por Capitu e o ciúme que transforma o casamento.\r\n\r\nNarrado em primeira pessoa, o romance deixa ao leitor a dúvida sobre a traição ([fonte][1]).\r\n\r\n----------\r\nContém:\r\n- [Dom Casmurro, edição de 1899](https://openlibrary.org/books/OL1M)\r\n\r\n[1]: https://pt.wikipedia.org/wiki/Dom_Casmurro"
+ },
+ "subjects": [
+  "Brazilian fiction",
+  "Jealousy",
+  "Marriage",
+  "Fiction",
+  "Rio de Janeiro (Brazil)"
+ ],
+ "subject_places": [
+  "Rio de Janeiro (Brazil)"
+ ],
+ "subject_times": [
+  "Século XIX"
+ ],
+ "covers": [
+  9001,
+  -1
+ ],
+ "first_publish_date": "1899",
+ "links": [
+  {
+   "title": "Dom Casmurro na Wikipédia",
+   "url": "https://pt.wikipedia.org/wiki/Dom_Casmurro",
+   "type": {
+    "key": "/type/link"
+   }
+  },
+  {
+   "title": "x",
+   "url": "javascript:alert(1)"
+  }
+ ]
+}

@@ -1,0 +1,400 @@
+{
+ "numFound": 45,
+ "start": 0,
+ "numFoundExact": true,
+ "docs": [
+  {
+   "key": "/works/OL2000W",
+   "title": "Livro de ficção científica 1",
+   "author_name": [
+    "Autora Exemplo"
+   ],
+   "author_key": [
+    "OL900A"
+   ],
+   "first_publish_year": 1950,
+   "edition_count": 1,
+   "language": [
+    "eng"
+   ],
+   "subject": [
+    "Science fiction"
+   ],
+   "ebook_access": "no_ebook"
+  },
+  {
+   "key": "/works/OL2001W",
+   "title": "Livro de ficção científica 2",
+   "author_name": [
+    "Autora Exemplo"
+   ],
+   "author_key": [
+    "OL900A"
+   ],
+   "first_publish_year": 1951,
+   "edition_count": 2,
+   "language": [
+    "eng"
+   ],
+   "subject": [
+    "Science fiction"
+   ],
+   "ebook_access": "no_ebook",
+   "cover_i": 9101
+  },
+  {
+   "key": "/works/OL2002W",
+   "title": "Livro de ficção científica 3",
+   "author_name": [
+    "Autora Exemplo"
+   ],
+   "author_key": [
+    "OL900A"
+   ],
+   "first_publish_year": 1952,
+   "edition_count": 3,
+   "language": [
+    "eng"
+   ],
+   "subject": [
+    "Science fiction"
+   ],
+   "ebook_access": "no_ebook",
+   "cover_i": 9102
+  },
+  {
+   "key": "/works/OL2003W",
+   "title": "Livro de ficção científica 4",
+   "author_name": [
+    "Autora Exemplo"
+   ],
+   "author_key": [
+    "OL900A"
+   ],
+   "first_publish_year": 1953,
+   "edition_count": 4,
+   "language": [
+    "eng"
+   ],
+   "subject": [
+    "Science fiction"
+   ],
+   "ebook_access": "no_ebook"
+  },
+  {
+   "key": "/works/OL2004W",
+   "title": "Livro de ficção científica 5",
+   "author_name": [
+    "Autora Exemplo"
+   ],
+   "author_key": [
+    "OL900A"
+   ],
+   "first_publish_year": 1954,
+   "edition_count": 5,
+   "language": [
+    "eng"
+   ],
+   "subject": [
+    "Science fiction"
+   ],
+   "ebook_access": "no_ebook",
+   "cover_i": 9104
+  },
+  {
+   "key": "/works/OL2005W",
+   "title": "Livro de ficção científica 6",
+   "author_name": [
+    "Autora Exemplo"
+   ],
+   "author_key": [
+    "OL900A"
+   ],
+   "first_publish_year": 1955,
+   "edition_count": 6,
+   "language": [
+    "eng"
+   ],
+   "subject": [
+    "Science fiction"
+   ],
+   "ebook_access": "no_ebook",
+   "cover_i": 9105
+  },
+  {
+   "key": "/works/OL2006W",
+   "title": "Livro de ficção científica 7",
+   "author_name": [
+    "Autora Exemplo"
+   ],
+   "author_key": [
+    "OL900A"
+   ],
+   "first_publish_year": 1956,
+   "edition_count": 7,
+   "language": [
+    "eng"
+   ],
+   "subject": [
+    "Science fiction"
+   ],
+   "ebook_access": "no_ebook"
+  },
+  {
+   "key": "/works/OL2007W",
+   "title": "Livro de ficção científica 8",
+   "author_name": [
+    "Autora Exemplo"
+   ],
+   "author_key": [
+    "OL900A"
+   ],
+   "first_publish_year": 1957,
+   "edition_count": 8,
+   "language": [
+    "eng"
+   ],
+   "subject": [
+    "Science fiction"
+   ],
+   "ebook_access": "no_ebook",
+   "cover_i": 9107
+  },
+  {
+   "key": "/works/OL2008W",
+   "title": "Livro de ficção científica 9",
+   "author_name": [
+    "Autora Exemplo"
+   ],
+   "author_key": [
+    "OL900A"
+   ],
+   "first_publish_year": 1958,
+   "edition_count": 9,
+   "language": [
+    "eng"
+   ],
+   "subject": [
+    "Science fiction"
+   ],
+   "ebook_access": "no_ebook",
+   "cover_i": 9108
+  },
+  {
+   "key": "/works/OL2009W",
+   "title": "Livro de ficção científica 10",
+   "author_name": [
+    "Autora Exemplo"
+   ],
+   "author_key": [
+    "OL900A"
+   ],
+   "first_publish_year": 1959,
+   "edition_count": 10,
+   "language": [
+    "eng"
+   ],
+   "subject": [
+    "Science fiction"
+   ],
+   "ebook_access": "no_ebook"
+  },
+  {
+   "key": "/works/OL2010W",
+   "title": "Livro de ficção científica 11",
+   "author_name": [
+    "Autora Exemplo"
+   ],
+   "author_key": [
+    "OL900A"
+   ],
+   "first_publish_year": 1960,
+   "edition_count": 11,
+   "language": [
+    "eng"
+   ],
+   "subject": [
+    "Science fiction"
+   ],
+   "ebook_access": "no_ebook",
+   "cover_i": 9110
+  },
+  {
+   "key": "/works/OL2011W",
+   "title": "Livro de ficção científica 12",
+   "author_name": [
+    "Autora Exemplo"
+   ],
+   "author_key": [
+    "OL900A"
+   ],
+   "first_publish_year": 1961,
+   "edition_count": 12,
+   "language": [
+    "eng"
+   ],
+   "subject": [
+    "Science fiction"
+   ],
+   "ebook_access": "no_ebook",
+   "cover_i": 9111
+  },
+  {
+   "key": "/works/OL2012W",
+   "title": "Livro de ficção científica 13",
+   "author_name": [
+    "Autora Exemplo"
+   ],
+   "author_key": [
+    "OL900A"
+   ],
+   "first_publish_year": 1962,
+   "edition_count": 13,
+   "language": [
+    "eng"
+   ],
+   "subject": [
+    "Science fiction"
+   ],
+   "ebook_access": "no_ebook"
+  },
+  {
+   "key": "/works/OL2013W",
+   "title": "Livro de ficção científica 14",
+   "author_name": [
+    "Autora Exemplo"
+   ],
+   "author_key": [
+    "OL900A"
+   ],
+   "first_publish_year": 1963,
+   "edition_count": 14,
+   "language": [
+    "eng"
+   ],
+   "subject": [
+    "Science fiction"
+   ],
+   "ebook_access": "no_ebook",
+   "cover_i": 9113
+  },
+  {
+   "key": "/works/OL2014W",
+   "title": "Livro de ficção científica 15",
+   "author_name": [
+    "Autora Exemplo"
+   ],
+   "author_key": [
+    "OL900A"
+   ],
+   "first_publish_year": 1964,
+   "edition_count": 15,
+   "language": [
+    "eng"
+   ],
+   "subject": [
+    "Science fiction"
+   ],
+   "ebook_access": "no_ebook",
+   "cover_i": 9114
+  },
+  {
+   "key": "/works/OL2015W",
+   "title": "Livro de ficção científica 16",
+   "author_name": [
+    "Autora Exemplo"
+   ],
+   "author_key": [
+    "OL900A"
+   ],
+   "first_publish_year": 1965,
+   "edition_count": 16,
+   "language": [
+    "eng"
+   ],
+   "subject": [
+    "Science fiction"
+   ],
+   "ebook_access": "no_ebook"
+  },
+  {
+   "key": "/works/OL2016W",
+   "title": "Livro de ficção científica 17",
+   "author_name": [
+    "Autora Exemplo"
+   ],
+   "author_key": [
+    "OL900A"
+   ],
+   "first_publish_year": 1966,
+   "edition_count": 17,
+   "language": [
+    "eng"
+   ],
+   "subject": [
+    "Science fiction"
+   ],
+   "ebook_access": "no_ebook",
+   "cover_i": 9116
+  },
+  {
+   "key": "/works/OL2017W",
+   "title": "Livro de ficção científica 18",
+   "author_name": [
+    "Autora Exemplo"
+   ],
+   "author_key": [
+    "OL900A"
+   ],
+   "first_publish_year": 1967,
+   "edition_count": 18,
+   "language": [
+    "eng"
+   ],
+   "subject": [
+    "Science fiction"
+   ],
+   "ebook_access": "no_ebook",
+   "cover_i": 9117
+  },
+  {
+   "key": "/works/OL2018W",
+   "title": "Livro de ficção científica 19",
+   "author_name": [
+    "Autora Exemplo"
+   ],
+   "author_key": [
+    "OL900A"
+   ],
+   "first_publish_year": 1968,
+   "edition_count": 19,
+   "language": [
+    "eng"
+   ],
+   "subject": [
+    "Science fiction"
+   ],
+   "ebook_access": "no_ebook"
+  },
+  {
+   "key": "/works/OL2019W",
+   "title": "Livro de ficção científica 20",
+   "author_name": [
+    "Autora Exemplo"
+   ],
+   "author_key": [
+    "OL900A"
+   ],
+   "first_publish_year": 1969,
+   "edition_count": 20,
+   "language": [
+    "eng"
+   ],
+   "subject": [
+    "Science fiction"
+   ],
+   "ebook_access": "no_ebook",
+   "cover_i": 9119
+  }
+ ]
+}

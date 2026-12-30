@@ -1,0 +1,10 @@
+{
+ "key": "/authors/OL501A",
+ "name": "Machado de Assis",
+ "personal_name": "Joaquim Maria Machado de Assis",
+ "birth_date": "21 June 1839",
+ "death_date": "29 September 1908",
+ "type": {
+  "key": "/type/author"
+ }
+}
